@@ -1,0 +1,5 @@
+.text-field { display: flex; flex-direction: column; }
+.text-field label { font-size: 13px; margin: 14px 0 6px; }
+.text-field-box { display: flex; border: 1px solid var(--color-border-input); border-radius: var(--radius-sm); }
+.text-field-box:focus-within { border-color: var(--color-primary); box-shadow: 0 0 0 2px var(--color-primary-soft); }
+.text-field input { flex: 1; min-width: 0; border: 0; outline: 0; padding: 12px; background: transparent; color: inherit; font: inherit; }
